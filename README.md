@@ -86,13 +86,13 @@ Requires GCC (C11 standard). Run from the repository root in a clean working dir
 
 ### Windows (PowerShell)
 ```powershell
-gcc -std=c11 -Wall -Wextra -Wpedantic Capstone_project_Final\main.c Capstone_project_Final\camp.c Capstone_project_Final\resources.c Capstone_project_Final\distribution.c Capstone_project_Final\reports.c Capstone_project_Final\dashboard.c Capstone_project_Final\file_handler.c -o relief.exe
+gcc -std=c11 -Wall -Wextra -Wpedantic src\main.c src\camp.c src\resources.c src\distribution.c src\reports.c src\dashboard.c src\file_handler.c -o relief.exe
 .\relief.exe
 ```
 
 ### Linux / macOS
 ```sh
-gcc -std=c11 -Wall -Wextra -Wpedantic Capstone_project_Final/main.c Capstone_project_Final/camp.c Capstone_project_Final/resources.c Capstone_project_Final/distribution.c Capstone_project_Final/reports.c Capstone_project_Final/dashboard.c Capstone_project_Final/file_handler.c -o relief
+gcc -std=c11 -Wall -Wextra -Wpedantic src/main.c src/camp.c src/resources.c src/distribution.c src/reports.c src/dashboard.c src/file_handler.c -o relief
 ./relief
 ```
 
@@ -164,7 +164,7 @@ Live terminal execution of `./relief` demonstrating camp registration, resource 
 
 - [`ideamonkeys.pdf`](ideamonkeys.pdf) — Complete working C11 modules compiled into a single PDF document.
 - [`ideamonkeys.pptx`](ideamonkeys.pptx) — Project presentation covering problem statement, solution, logic, implementation, sample outputs, and conclusion.
-- [`Capstone_project_Final/`](Capstone_project_Final/) — Modular C11 source files (`relief.h`, `main.c`, `camp.c`, `resources.c`, `distribution.c`, `reports.c`, `dashboard.c`, `file_handler.c`).
+- [`src/`](src/) — Modular C11 source files (`relief.h`, `main.c`, `camp.c`, `resources.c`, `distribution.c`, `reports.c`, `dashboard.c`, `file_handler.c`).
 - [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`) and terminal execution screenshots (`demo/screenshots/`).
 - [`docs/`](docs/) — Supporting project documentation (`Idea_Monkey_Disaster_Relief_Final(1).pdf`, `Idea_Monkey_Full_Project_Demo.pdf`).
 - [`Makefile`](Makefile) — Build automation.

@@ -1,6 +1,6 @@
 CC := gcc
 CFLAGS := -std=c11 -Wall -Wextra -Wpedantic
-SRC_DIR := Capstone_project_Final
+SRC_DIR := src
 SRCS := $(SRC_DIR)/main.c \
         $(SRC_DIR)/camp.c \
         $(SRC_DIR)/resources.c \
