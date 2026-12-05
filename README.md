@@ -162,8 +162,8 @@ Live terminal execution of `./relief` demonstrating camp registration, resource 
 
 ## 9. Repository Contents
 
-- [`Idea_Monkey.pdf`](Idea_Monkey.pdf) — Complete working C11 modules compiled into a single PDF document.
-- [`Idea_Monkey.pptx`](Idea_Monkey.pptx) — Project presentation covering problem statement, solution, logic, implementation, sample outputs, and conclusion.
+- [`ideamonkeys.pdf`](ideamonkeys.pdf) — Complete working C11 modules compiled into a single PDF document.
+- [`ideamonkeys.pptx`](ideamonkeys.pptx) — Project presentation covering problem statement, solution, logic, implementation, sample outputs, and conclusion.
 - [`Capstone_project_Final/`](Capstone_project_Final/) — Modular C11 source files (`relief.h`, `main.c`, `camp.c`, `resources.c`, `distribution.c`, `reports.c`, `dashboard.c`, `file_handler.c`) and full demo PDF.
 - [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`).
 - [`docs/`](docs/) — Supporting project documentation (`Idea_Monkey_Disaster_Relief_Final(1).pdf`).
