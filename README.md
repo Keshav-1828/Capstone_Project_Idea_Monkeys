@@ -135,28 +135,28 @@ Verified with strict GCC C11 compilation (`-std=c11 -Wall -Wextra -Wpedantic`), 
 Live terminal execution of `./relief` demonstrating camp registration, resource management, input validation, volunteer assignment, shortage dashboard ranking, stock display, report export, and safe exit:
 
 1. **Launch & Add Camp (Option 1 → 1)**  
-   ![Launch and Add Camp](screenshots/01_launch_and_add_camp.jpg)
+   ![Launch and Add Camp](demo/screenshots/01_launch_and_add_camp.jpg)
 
 2. **Add Resource to Stock (Option 2)**  
-   ![Add Resource](screenshots/02_add_resource.png)
+   ![Add Resource](demo/screenshots/02_add_resource.png)
 
 3. **Camp Lookup Validation & Relief Dashboard Summary (Options 7 & 9)**  
-   ![Camp Validation and Dashboard](screenshots/03_camp_validation_and_dashboard.png)
+   ![Camp Validation and Dashboard](demo/screenshots/03_camp_validation_and_dashboard.png)
 
 4. **Dashboard Camp Ranking & Register Volunteer (Options 9 & 8)**  
-   ![Dashboard Ranking and Add Volunteer](screenshots/04_dashboard_ranking_and_add_volunteer.png)
+   ![Dashboard Ranking and Add Volunteer](demo/screenshots/04_dashboard_ranking_and_add_volunteer.png)
 
 5. **Updated Dashboard with Registered Volunteer (Option 9)**  
-   ![Updated Dashboard](screenshots/05_updated_dashboard.jpg)
+   ![Updated Dashboard](demo/screenshots/05_updated_dashboard.jpg)
 
 6. **Display Current Resource Stock & Full Dashboard (Options 5 & 9)**  
-   ![Display Stock and Dashboard](screenshots/06_display_stock_and_dashboard.jpg)
+   ![Display Stock and Dashboard](demo/screenshots/06_display_stock_and_dashboard.jpg)
 
 7. **Save All 6 Record Files & Export Summary Report (Option 10 → 1)**  
-   ![Save and Export Report](screenshots/07_save_and_export_report.jpg)
+   ![Save and Export Report](demo/screenshots/07_save_and_export_report.jpg)
 
 8. **Save & Clean Exit (Option 11)**  
-   ![Save and Exit](screenshots/08_save_and_exit.png)
+   ![Save and Exit](demo/screenshots/08_save_and_exit.png)
 
 ---
 
@@ -165,7 +165,6 @@ Live terminal execution of `./relief` demonstrating camp registration, resource 
 - [`ideamonkeys.pdf`](ideamonkeys.pdf) — Complete working C11 modules compiled into a single PDF document.
 - [`ideamonkeys.pptx`](ideamonkeys.pptx) — Project presentation covering problem statement, solution, logic, implementation, sample outputs, and conclusion.
 - [`Capstone_project_Final/`](Capstone_project_Final/) — Modular C11 source files (`relief.h`, `main.c`, `camp.c`, `resources.c`, `distribution.c`, `reports.c`, `dashboard.c`, `file_handler.c`) and full demo PDF.
-- [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`).
+- [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`) and terminal execution screenshots (`demo/screenshots/`).
 - [`docs/`](docs/) — Supporting project documentation (`Idea_Monkey_Disaster_Relief_Final(1).pdf`).
-- [`screenshots/`](screenshots/) — Terminal execution screenshots of the running program.
 - [`Makefile`](Makefile) — Build automation.
