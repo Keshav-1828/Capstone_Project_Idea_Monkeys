@@ -168,4 +168,4 @@ Live terminal execution of `./relief` demonstrating camp registration, resource 
 - [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`).
 - [`docs/`](docs/) — Supporting project documentation (`Idea_Monkey_Disaster_Relief_Final(1).pdf`).
 - [`screenshots/`](screenshots/) — Terminal execution screenshots of the running program.
-- [`Makefile`](Makefile) & [`LICENSE`](LICENSE) — Build automation and MIT License.
+- [`Makefile`](Makefile) — Build automation.
