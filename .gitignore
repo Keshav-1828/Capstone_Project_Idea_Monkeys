@@ -1,0 +1,24 @@
+# Compiled binaries and objects
+relief
+relief.exe
+*.exe
+*.o
+*.out
+
+# Runtime data files, locks, backups, and reports
+camps.txt
+families.txt
+volunteers.txt
+resources.txt
+distribution.txt
+transactions.txt
+relief_report.txt
+.relief-save.lock
+*.bak
+*.tmp
+
+# Office temp lock files and OS/editor files
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
