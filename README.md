@@ -164,7 +164,7 @@ Live terminal execution of `./relief` demonstrating camp registration, resource 
 
 - [`ideamonkeys.pdf`](ideamonkeys.pdf) — Complete working C11 modules compiled into a single PDF document.
 - [`ideamonkeys.pptx`](ideamonkeys.pptx) — Project presentation covering problem statement, solution, logic, implementation, sample outputs, and conclusion.
+- [`Idea_Monkey_Disaster_Relief_Final(1).pdf`](Idea_Monkey_Disaster_Relief_Final(1).pdf) & [`Idea_Monkey_Full_Project_Demo.pdf`](Idea_Monkey_Full_Project_Demo.pdf) — Supporting project documentation and demo guide.
 - [`src/`](src/) — Modular C11 source files (`relief.h`, `main.c`, `camp.c`, `resources.c`, `distribution.c`, `reports.c`, `dashboard.c`, `file_handler.c`).
 - [`demo/`](demo/) — Scripted test inputs (`01_setup_and_partial.txt`, `02_reload_and_fulfill.txt`) and terminal execution screenshots (`demo/screenshots/`).
-- [`docs/`](docs/) — Supporting project documentation (`Idea_Monkey_Disaster_Relief_Final(1).pdf`, `Idea_Monkey_Full_Project_Demo.pdf`).
 - [`Makefile`](Makefile) — Build automation.
